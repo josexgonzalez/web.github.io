@@ -1,0 +1,24 @@
+COMO CONSEGUIR BluPoint.exe (sin compilar nada en tu PC)
+
+1) Crea una cuenta/inicia sesión en https://github.com/
+2) Pulsa el + (arriba a la derecha) > New repository.
+3) Nombre: BluPoint-Windows. Selecciona Public o Private y pulsa Create repository.
+4) En el repositorio, Add file > Upload files.
+5) Descomprime este paquete en tu PC y arrastra TODO el contenido de la carpeta (incluida la carpeta .github) a la página de Upload files.
+   IMPORTANTE: activa la opción para mostrar archivos ocultos en el Explorador si no ves .github.
+6) Pulsa Commit changes.
+7) Abre la pestaña Actions. Entra en “Build BluPoint Windows EXE”. Espera a que termine en verde.
+8) En la parte inferior de esa ejecución, en Artifacts, descarga “BluPoint-Windows-x64”.
+9) Descomprime el ZIP descargado: dentro estará BluPoint.exe.
+
+REQUISITO EN EL PC DONDE LO USES
+- Instalar Npcap una sola vez: https://npcap.com/
+- Ejecutar BluPoint.exe como administrador.
+- Conectar PC y PS5 por Ethernet en la misma red local.
+- En PS5: IP manual 10.77.0.2, máscara 255.255.255.0, puerta de enlace 10.77.0.1.
+
+IMPORTANTE
+- Este paquete no incluye el controlador Npcap; debe instalarse por separado.
+- El README original advierte que la estabilidad del sistema PS5 no está garantizada.
+- La versión incluida documenta la cadena completa hasta firmware 13.60. 14.00 es solo RCE de userland y 14.42+ está parcheado.
+- El ejecutable generado por GitHub Actions aún debe probarse en tu Windows/tu red.
